@@ -46,7 +46,7 @@ Este sistema resuelve el flujo completo de punta a punta:
 2. Abre ambos archivos simultáneamente en Microsoft Excel de escritorio (las referencias estructuradas externas de SUMAPRODUCTO requieren el libro origen abierto en la aplicación de escritorio; en Excel Web mostrarán #¡REF!).
 3. Para probar la actualización de hallazgos en Datos → Actualizar todo, reemplaza la ruta genérica del paso Origen en el Editor de Power Query por la ruta local de tu equipo hacia LPA_Tabla-Maestra_Template.xlsx.
 
-Autor
+Autor: 
 Jair Martínez — Ingeniero en Sistemas Computacionales / Inteligencia de Negocios y Ciencia de Datos / Administración de Sistemas
 
 ---
