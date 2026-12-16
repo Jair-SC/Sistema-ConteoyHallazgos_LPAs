@@ -37,7 +37,7 @@ Este sistema resuelve el flujo completo de punta a punta:
              │  • Hojas Mensuales (KPIs semanales + Hallazgos)    │
              │  • C.P (Conformidad de Proceso por celda/área)     │
              └────────────────────────────────────────────────────┘
-
+```
 ---
 
 ## Requisitos para probar las plantillas localmente
@@ -48,3 +48,5 @@ Este sistema resuelve el flujo completo de punta a punta:
 
 Autor
 Jair Martínez — Ingeniero en Sistemas Computacionales / Inteligencia de Negocios y Ciencia de Datos / Administración de Sistemas
+
+---
